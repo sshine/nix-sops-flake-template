@@ -1,0 +1,7 @@
+keys:
+  - &sshine age1dmpgxjdt7g6r4rc9606ktrzmzzdktf9p8exhed0xzcdcr5su3y5st5vff5
+creation_rules:
+- path_regex: secrets/[^/]+\.yaml$
+  key_groups:
+  - age:
+    - *sshine
